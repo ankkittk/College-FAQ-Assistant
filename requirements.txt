@@ -1,0 +1,7 @@
+langgraph==0.2.28
+langchain-groq==0.1.9
+langchain-core==0.2.40
+chromadb==0.5.3
+sentence-transformers==3.0.1
+streamlit==1.37.0
+python-dotenv==1.0.1
