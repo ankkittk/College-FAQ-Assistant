@@ -10,7 +10,7 @@ Architecture:
 FIX: In newer LangGraph versions "answer" is a reserved internal key.
      The node is named "generate" and the state field is "final_answer".
 
-Author : [Your Name]
+Author : ANKITT KUSHARY
 Course : Agentic AI Hands-On Course | Dr. Kanthi Kiran Sirra
 """
 
